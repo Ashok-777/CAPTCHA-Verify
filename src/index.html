@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAPTCHA Verification</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="captcha-container" id="captcha-container">
+        <h2>CAPTCHA Verification</h2>
+        <div id="tick-box-container">
+            <input type="checkbox" id="tick-box">
+            <label for="tick-box">I'm not a robot</label>
+        </div>
+        <canvas id="captcha-canvas" width="250" height="100" style="display: none;"></canvas>
+        <input type="text" id="captcha-input" placeholder="Enter CAPTCHA" style="display: none;">
+        <button id="verify-btn" style="display: none;">Verify</button>
+        <button id="reset-btn" style="display: none;">Reset CAPTCHA</button>
+        <p id="error-msg"></p>
+        <p id="wait-msg"></p>
+    </div>
+    <div id="loading-screen" style="display: none;">
+        <p>Please wait...</p>
+    </div>
+    <div id="secret-page" style="display: none;">
+        <p id="secret-msg"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
