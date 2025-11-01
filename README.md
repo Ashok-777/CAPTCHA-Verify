@@ -67,12 +67,14 @@ This project is licensed under the MIT License. See the License file for details
 
 ---
 
+Here’s a fully corrected and ready-to-copy version of your README.md section for the CAPTCHA project, with proper links and formatting:
+
+````markdown
 ## 💻 Installation & Execution
 
 Follow these steps to run the **CAPTCHA Verification** system on your local machine:
 
 ---
-
 
 ### 1. Download or Clone the Project
 
@@ -80,16 +82,16 @@ You can either:
 
 **Option A – Download ZIP:**
 
-1. Go to your [CAPTCHA Verification GitHub Repository](https://github.com/yourusername/captcha-verification)
+1. Go to the [CAPTCHA Verification GitHub Repository](https://github.com/Ashok-777/CAPTCHA-Verify)
 2. Click **Code → Download ZIP**
 3. Extract the ZIP to a folder on your computer
 
 **Option B – Clone with Git:**
 
 ```bash
-git clone https://github.com/yourusername/captcha-verification.git
-cd captcha-verification
-```
+git clone https://github.com/Ashok-777/CAPTCHA-Verify.git
+cd CAPTCHA-Verify
+````
 
 ---
 
@@ -126,4 +128,4 @@ This will automatically open the project in your default browser and reload on c
 4. If correct, a loading screen will appear, then the secret message will be revealed.
 5. If incorrect, the input will be locked for 10 seconds. You can click **Reset CAPTCHA** to try a new code.
 
----
+```
