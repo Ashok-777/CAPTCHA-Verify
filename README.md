@@ -58,18 +58,12 @@ Unlike simple text CAPTCHAs, this system uses layered distortion techniques that
 6. User can reset the CAPTCHA anytime to get a new challenge.  
 
 ---
-Here’s a clear **Installation & Execution** guide for your CAPTCHA Verification system so users can easily run it locally:
-
----
 ## License
 
 This project is licensed under the MIT License. See the License file for details.
 
 ---
 
-Here’s a fully corrected and ready-to-copy version of your README.md section for the CAPTCHA project, with proper links and formatting:
-
-````markdown
 ## 💻 Installation & Execution
 
 Follow these steps to run the **CAPTCHA Verification** system on your local machine:
