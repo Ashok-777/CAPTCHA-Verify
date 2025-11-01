@@ -58,10 +58,78 @@ Unlike simple text CAPTCHAs, this system uses layered distortion techniques that
 6. User can reset the CAPTCHA anytime to get a new challenge.  
 
 ---
+Here’s a clear **Installation & Execution** guide for your CAPTCHA Verification system so users can easily run it locally:
 
-## 🚀 Getting Started
+---
+## License
 
-1. Clone this repository:  
+This project is licensed under the MIT License. See the License file for details.
+
+---
+
+## 💻 Installation & Execution
+
+Follow these steps to run the **CAPTCHA Verification** system on your local machine:
+
+---
+
+
+### 1. Download or Clone the Project
+
+You can either:
+
+**Option A – Download ZIP:**
+
+1. Go to your [CAPTCHA Verification GitHub Repository](https://github.com/yourusername/captcha-verification)
+2. Click **Code → Download ZIP**
+3. Extract the ZIP to a folder on your computer
+
+**Option B – Clone with Git:**
+
 ```bash
 git clone https://github.com/yourusername/captcha-verification.git
 cd captcha-verification
+```
+
+---
+
+### 2. Open the Project
+
+1. Inside the project folder, locate the `index.html` file.
+2. Double-click `index.html` **or** right-click → **Open with** → choose your preferred modern browser (Chrome, Firefox, Edge, etc.).
+
+> ✅ The CAPTCHA system will load. Tick the checkbox to generate a CAPTCHA, enter the code, and verify to unlock the secret message.
+
+---
+
+### 3. Optional: Run via Local Server (Recommended for Development)
+
+Using a local server is useful if you plan to edit the files and want automatic refresh:
+
+```bash
+# Install live-server globally (requires Node.js)
+npm install -g live-server
+
+# Start the server in the project folder
+live-server
+```
+
+This will automatically open the project in your default browser and reload on code changes.
+
+---
+
+### 4. How to Use
+
+1. Tick the **“I’m not a robot”** checkbox.
+2. Enter the 6-character CAPTCHA displayed on the canvas.
+3. Click **Verify**.
+4. If correct, a loading screen will appear, then the secret message will be revealed.
+5. If incorrect, the input will be locked for 10 seconds. You can click **Reset CAPTCHA** to try a new code.
+
+---
+
+This approach allows any user—even without coding knowledge—to run and explore your CAPTCHA system safely.
+
+---
+
+If you want, I can also **write a concise Markdown README.md** with screenshots and this installation guide ready for GitHub, so users can directly copy and paste it. Do you want me to do that?
