@@ -127,9 +127,3 @@ This will automatically open the project in your default browser and reload on c
 5. If incorrect, the input will be locked for 10 seconds. You can click **Reset CAPTCHA** to try a new code.
 
 ---
-
-This approach allows any user—even without coding knowledge—to run and explore your CAPTCHA system safely.
-
----
-
-If you want, I can also **write a concise Markdown README.md** with screenshots and this installation guide ready for GitHub, so users can directly copy and paste it. Do you want me to do that?
