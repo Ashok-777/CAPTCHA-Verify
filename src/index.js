@@ -1,3 +1,5 @@
+// © Ashok-777
+// GitHub: https://github.com/Ashok-777
 let captchaCode = '';
 let verified = false;
 let waitTime = 0;
@@ -99,7 +101,5 @@ document.getElementById('reset-btn').addEventListener('click', () => {
     document.getElementById('captcha-input').value = '';
     document.getElementById('error-msg').textContent = '';
 });
-
-
-
-
+// © Ashok-777
+// GitHub: https://github.com/Ashok-777
