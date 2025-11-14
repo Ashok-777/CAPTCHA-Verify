@@ -122,4 +122,9 @@ This will automatically open the project in your default browser and reload on c
 4. If correct, a loading screen will appear, then the secret message will be revealed.
 5. If incorrect, the input will be locked for 10 seconds. You can click **Reset CAPTCHA** to try a new code.
 
-```
+``
+---
+
+<p align="center">© Ashok-777 | Crafted with ❤️ and curiosity</p>
+
+---
