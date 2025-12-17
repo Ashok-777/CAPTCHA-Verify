@@ -58,6 +58,15 @@ Unlike simple text CAPTCHAs, this system uses layered distortion techniques that
 6. User can reset the CAPTCHA anytime to get a new challenge.  
 
 ---
+
+## Future Enhancement
+
+•Full-stack
+•Deployment 
+
+```work is under progress```
+---
+
 ## License
 
 This project is licensed under the MIT License. See the License file for details.
